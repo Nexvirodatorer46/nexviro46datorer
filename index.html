@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexviro Datorer</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0b1220;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+    background:#111a2e;
+}
+
+header img{
+    width:180px;
+    border-radius:20px;
+}
+
+h1{
+    margin:15px 0 5px;
+    font-size:40px;
+}
+
+p{
+    color:#b6c2ff;
+}
+
+section{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.card{
+    background:#111a2e;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+input, select, textarea{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    padding:14px;
+    background:#4f7cff;
+    border:none;
+    color:white;
+    font-weight:bold;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#3b66ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpg">
+    <h1>NEXVIRO DATORER</h1>
+    <p>Bygger • Rensar • Fixar • Optimerar</p>
+</header>
+
+<section>
+    <h2>Tjänster</h2>
+
+    <div class="card">🪟 Installera Windows</div>
+    <div class="card">⚡ Rensa & optimera datorer</div>
+    <div class="card">🛠️ Bygga gaming-PC</div>
+    <div class="card">🔧 Felsökning</div>
+</section>
+
+<section>
+    <h2>Boka tid</h2>
+
+    <form action="https://formsubmit.co/Nexvirodatorer46@gmail.com" method="POST">
+
+        <input type="text" name="namn" placeholder="Namn" required>
+
+        <input type="email" name="email" placeholder="E-post" required>
+
+        <input type="tel" name="telefon" placeholder="Telefon">
+
+        <select name="tjanst" required>
+            <option value="">Välj tjänst</option>
+            <option>Windows-installation</option>
+            <option>Datorrensning</option>
+            <option>Bygga PC</option>
+            <option>Felsökning</option>
+        </select>
+
+        <textarea name="beskrivning" placeholder="Beskriv vad du behöver hjälp med"></textarea>
+
+        <button type="submit">Skicka bokning</button>
+
+    </form>
+</section>
+
+</body>
+</html>
